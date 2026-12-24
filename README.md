@@ -64,3 +64,5 @@ docker run --rm -v "${PWD}:/data" factorypulse-ingestion --count 20 --output /da
 ## License
 
 MIT © 2026 David
+
+**Autor** [David (@david2526IA)](https://github.com/david2526IA)
